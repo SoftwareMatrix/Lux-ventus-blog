@@ -861,3 +861,115 @@ input {
   color: var(--color-text);
 }
 
+/* ========== რესპონსივი ========== */
+/* პლანშეტები და პატარა ლეპტოპები */
+@media (max-width: 1100px) {
+  :root {
+    --page-gutter: 32px;
+  }
+
+  .featured-section {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .featured-body {
+    padding: 24px 32px 36px;
+  }
+
+  .trending-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topics-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .topic-card {
+    aspect-ratio: auto;
+    min-height: 260px;
+  }
+
+  .article-row {
+    flex-direction: column;
+  }
+
+  .article-row-image {
+    width: 100%;
+    max-width: none;
+    height: 240px;
+  }
+
+  .nav-links {
+    gap: 12px;
+    margin-right: 12px;
+  }
+}
+
+/* მობილური ნავიგაცია და ერთ სვეტად განლაგებული კონტენტი */
+@media (max-width: 768px) {
+  :root {
+    --page-gutter: 20px;
+  }
+
+  .featured-section {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    gap: 12px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: flex-start;
+    margin: 0;
+    width: 100%;
+  }
+
+  .site-search {
+    top: 72px;
+  }
+
+  .hero-image-wrap {
+    min-height: 320px;
+    aspect-ratio: auto;
+    height: 380px;
+  }
+
+  .topics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .featured-body,
+  .article-row-body {
+    padding: 24px;
+  }
+
+  .article-excerpt {
+    max-width: 100%;
+  }
+
+  .article-meta {
+    flex-wrap: wrap;
+    gap: 8px 12px;
+  }
+
+  .article-meta .meta-date {
+    margin-right: 0;
+  }
+}
+
+/* Topics ქარდების ერთ სვეტად განლაგება */
+@media (max-width: 480px) {
+  .topics-grid {
+    grid-template-columns: 1fr;
+  }
+}
