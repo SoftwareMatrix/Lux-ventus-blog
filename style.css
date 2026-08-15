@@ -238,3 +238,80 @@ input {
   transform: scale(1);
 }
 
+/* ========== ჰერო სექცია ========== */
+.hero {
+  margin-top: 16px;
+}
+
+.hero-image-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1272 / 559;
+  min-height: 360px;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  padding: clamp(80px, 17vw, 218px) clamp(24px, 4vw, 57px) 40px;
+}
+
+.hero-bg-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: transparent;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 627px;
+}
+
+.hero-label {
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0.23em;
+  color: #fff;
+  margin: 0 0 22px;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  max-width: 627px;
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: clamp(28px, 3.2vw, 46px);
+  line-height: 1.5;
+  color: #ffffff;
+  margin: 0 0 19px;
+}
+
+/* "Ventus Fashion" — ფეიჯის მთავარი თაითლი */
+.hero-title span {
+  font-weight: 700;
+  background: linear-gradient(90deg, #4ce0d7 43.06%, #8ba9f4 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-sub {
+  font-weight: 400;
+  font-size: clamp(16px, 1.4vw, 20px);
+  line-height: 1.5;
+  color: #fff;
+  max-width: 494px;
+  margin: 0;
+}
+
