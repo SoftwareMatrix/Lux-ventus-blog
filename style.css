@@ -315,3 +315,128 @@ input {
   margin: 0;
 }
 
+/* ========== ქარდები (Topics) ========== */
+.topics-section {
+  padding-top: 60px;
+}
+
+.section-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: clamp(24px, 2.2vw, 32px);
+  line-height: 1.5;
+  color: var(--color-text);
+  margin-bottom: 32px;
+}
+
+.topics-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.topic-card {
+  width: 100%;
+  aspect-ratio: 204 / 291;
+  background: #ffffff;
+  box-shadow: var(--shadow-card);
+  border-radius: var(--radius-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16% 8% 10%;
+  cursor: pointer;
+  transition:
+    transform var(--hover-transition),
+    box-shadow var(--hover-transition);
+}
+
+.topic-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 16px 28px rgba(0, 0, 0, 0.12);
+}
+
+.topic-icon {
+  width: 50%;
+  max-width: 103px;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.topic-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: filter var(--hover-transition);
+}
+
+.topic-card:hover .topic-icon img {
+  filter: brightness(0) saturate(100%) invert(82%) sepia(32%) saturate(548%)
+    hue-rotate(127deg) brightness(0.95);
+}
+
+.topic-name {
+  width: 100%;
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: clamp(14px, 1.4vw, 20px);
+  line-height: 1.5;
+  text-align: center;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.topic-btn {
+  position: relative;
+  width: 70%;
+  max-width: 144px;
+  min-height: 36px;
+  padding: 8px 12px;
+  background: transparent;
+  border-radius: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 18px;
+  text-align: center;
+  color: var(--color-text);
+  z-index: 1;
+}
+
+.topic-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 40px;
+  background: var(--color-teal);
+  transform: rotate(-0.47deg) scale(0.7);
+  transform-origin: center;
+  opacity: 0;
+  transition:
+    opacity var(--hover-transition),
+    transform var(--hover-transition);
+  z-index: -1;
+}
+
+.topic-btn:hover::before,
+.topic-btn:focus-visible::before {
+  opacity: 1;
+  transform: rotate(-0.47deg) scale(1);
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background: var(--color-muted);
+  margin-top: 56px;
+}
+
