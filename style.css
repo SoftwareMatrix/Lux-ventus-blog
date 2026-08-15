@@ -650,3 +650,81 @@ input {
   transition: stroke var(--hover-transition);
 }
 
+/* ========== ტრენდინგი ========== */
+.trending-section {
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.trending-title {
+  font-weight: 700;
+  font-size: clamp(24px, 2.2vw, 32px);
+  line-height: 1.5;
+  color: var(--color-text);
+  margin-bottom: 32px;
+}
+
+.trending-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 2.8vw, 40px);
+}
+
+.trend-card {
+  background: #fff;
+  box-shadow: var(--shadow-card);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+.trend-image-wrap {
+  position: relative;
+  aspect-ratio: 579 / 278;
+  background: #d9d9d9;
+  overflow: hidden;
+}
+
+.section-image--summer {
+  object-fit: cover;
+  object-position: 72% 28%;
+}
+
+.trend-body {
+  padding: clamp(20px, 2.2vw, 32px) clamp(20px, 2.8vw, 40px)
+    clamp(24px, 2.8vw, 40px);
+}
+
+.trend-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.author-avatar {
+  width: 66px;
+  height: 51px;
+  border-radius: 50%;
+  background-image: url("assets/circle face.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  flex-shrink: 0;
+}
+
+.trend-title {
+  font-weight: 700;
+  font-size: clamp(20px, 1.8vw, 26px);
+  line-height: 1.5;
+  color: var(--color-text);
+  margin-bottom: 16px;
+}
+
+.trend-excerpt {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--color-text);
+  margin-bottom: 28px;
+}
+
