@@ -1,0 +1,65 @@
+/* ========== ბაზა / ცვლადები ========== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --page-width: 1440px; /* Figma artboard */
+  --page-gutter: 84px;
+  --color-text: #262626;
+  --color-muted: #bcbcbc;
+  --color-teal: #4ce0d7;
+  --color-bg: #f9f9f9;
+  --shadow-card: 0px 6px 6px rgba(0, 0, 0, 0.05);
+  --radius-card: 20px;
+  --hover-transition: 0.35s ease 0.05s;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ყველა მთავარი სექცია ერთ კონტეინერში (max 1440px) */
+.navbar,
+.hero,
+.topics-section,
+.featured-section,
+.trending-section,
+.article-list,
+.footer {
+  width: 100%;
+  max-width: var(--page-width);
+  margin-inline: auto;
+  padding-left: var(--page-gutter);
+  padding-right: var(--page-gutter);
+}
+
