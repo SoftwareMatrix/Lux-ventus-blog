@@ -728,3 +728,53 @@ input {
   margin-bottom: 28px;
 }
 
+/* ========== სტატიების სია ========== */
+.article-list {
+  padding-bottom: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.article-row {
+  background: #fff;
+  box-shadow: var(--shadow-card);
+  border-radius: var(--radius-card);
+  display: flex;
+  overflow: hidden;
+  min-height: 368px;
+}
+
+.article-row-image {
+  position: relative;
+  width: 45%;
+  max-width: 548px;
+  flex-shrink: 0;
+  background: #d9d9d9;
+  overflow: hidden;
+}
+
+.article-row-body {
+  flex: 1;
+  padding: clamp(24px, 2.8vw, 40px) clamp(24px, 3.8vw, 56px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.article-row-title {
+  font-weight: 700;
+  font-size: clamp(20px, 1.8vw, 26px);
+  line-height: 1.5;
+  color: var(--color-text);
+  margin-bottom: 16px;
+}
+
+.article-row-excerpt {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--color-text);
+  margin-bottom: 28px;
+}
+
