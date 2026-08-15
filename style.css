@@ -778,3 +778,86 @@ input {
   margin-bottom: 28px;
 }
 
+/* ========== ფუთერი ========== */
+.footer {
+  background: #fff;
+  box-shadow: 6px 0 6px rgba(0, 0, 0, 0.05);
+  border-radius: 40px 40px 0 0;
+  padding-top: 48px;
+  padding-bottom: 32px;
+  margin-top: 40px;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.footer-logo {
+  display: inline-flex;
+}
+
+.footer-social-block {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 24px;
+}
+
+.footer-social-label {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 39px;
+  color: #262626;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.social-icons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.social-icon {
+  width: 31px;
+  height: 31px;
+  background: #4ce0d7;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  transition:
+    color var(--hover-transition),
+    transform var(--hover-transition);
+}
+
+.social-icon:hover {
+  color: #262626;
+  transform: scale(1.08);
+}
+
+.social-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.footer-divider {
+  width: 100%;
+  height: 1px;
+  background: var(--color-muted);
+  margin: 32px 0 20px;
+}
+
+.footer-copy {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--color-text);
+}
+
